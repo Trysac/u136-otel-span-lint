@@ -8,7 +8,7 @@ Instrumentation drifts from the OpenTelemetry semantic conventions: services sti
 
 ## Installation
 
-`pip install trysac-otel-span-lint`
+Not published to PyPI yet. Install it from GitHub: `pip install "git+https://github.com/Trysac/u136-otel-span-lint"`
 
 ## Usage
 
